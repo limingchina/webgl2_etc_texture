@@ -1,0 +1,9 @@
+{
+  "name": "webgl2-etc2-texture-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free WebGL2 demo that renders a compressed ETC2 texture.",
+  "scripts": {
+    "start": "python3 -m http.server 8080"
+  }
+}
